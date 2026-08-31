@@ -19,12 +19,12 @@ Extensive numerical experiments demonstrate its advantages over existing methods
 
 
 == Download
-- [https://arxiv.org/pdf/2607.19074]  \n
+- [https://arxiv.org/pdf/2607.19074 Paper]  \n
 
 == Bibtex
 ~~~
 
-@article{du2026CADMMprox,\n
+@article{du2026LCADMM,\n
   title={Decentralized Linearized Consensus ADMM with Efficient Quantized Communication
 
 },\n
