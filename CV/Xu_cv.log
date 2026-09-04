@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.8.4)  24 AUG 2026 21:14
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.8.4)  4 SEP 2026 15:30
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -782,13 +782,10 @@ Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 (c:/texlive/2025/texmf-dist/tex/latex/xcolor/svgnam.def
 File: svgnam.def 2024/09/29 v3.02 Predefined colors according to SVG 1.1 (UK)
 )
-(c:/texlive/2025/texmf-dist/tex/latex/xurl/xurl.sty
-Package: xurl 2022/01/09 v 0.10 modify URL breaks
-
 (c:/texlive/2025/texmf-dist/tex/latex/url/url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
-))
+)
 (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hyperref.sty
 Package: hyperref 2024-11-05 v7.01l Hypertext links for LaTeX
 
@@ -1247,9 +1244,6 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 ne 511.
 
 
-
-[6]
-
 Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              You've used the KOMA-Script implementation of \@ssect
 (scrartcl)              from within a non compatible caller, that does not
@@ -1258,6 +1252,8 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 ne 528.
 
 
+
+[6]
 
 [7]
 
@@ -1270,13 +1266,13 @@ Package rerunfilecheck Info: File `Xu_cv.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 16968 strings out of 473190
- 296400 string characters out of 5719980
- 908807 words of memory out of 5000000
- 39880 multiletter control sequences out of 15000+600000
+ 16943 strings out of 473190
+ 295827 string characters out of 5719980
+ 905506 words of memory out of 5000000
+ 39859 multiletter control sequences out of 15000+600000
  572318 words of font info for 112 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,12n,107p,10907b,578s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 108i,12n,107p,10907b,582s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><c:/tex
 live/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmitt10.pfb><c:/texlive/202
 5/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2025/texmf-d
@@ -1286,10 +1282,10 @@ lic/amsfonts/cm/cmsy8.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfon
 ts/cm/cmti10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmt
 t10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb><c
 :/texlive/2025/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb>
-Output written on Xu_cv.pdf (8 pages, 158053 bytes).
+Output written on Xu_cv.pdf (8 pages, 156734 bytes).
 PDF statistics:
- 137 PDF objects out of 1000 (max. 8388607)
- 105 compressed objects within 2 object streams
+ 134 PDF objects out of 1000 (max. 8388607)
+ 102 compressed objects within 2 object streams
  23 named destinations out of 1000 (max. 500000)
  26625 words of extra memory for PDF output out of 29859 (max. 10000000)
 
