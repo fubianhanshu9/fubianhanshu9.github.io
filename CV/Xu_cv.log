@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022) (preloaded format=pdflatex 2022.12.21)  8 SEP 2026 10:44
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022) (preloaded format=pdflatex 2022.12.21)  1 NOV 2026 13:12
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -703,10 +703,10 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              from within a non compatible caller, that does not
 (scrartcl)              \scr@s@ct@@nn@m@ locally.
 (scrartcl)              This could result in several error messages on input li
-ne 185.
+ne 187.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 186--188
+Underfull \hbox (badness 10000) in paragraph at lines 188--190
 
  []
 
@@ -717,18 +717,18 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              from within a non compatible caller, that does not
 (scrartcl)              \scr@s@ct@@nn@m@ locally.
 (scrartcl)              This could result in several error messages on input li
-ne 312.
+ne 314.
 
-(d:/texlive/2022/texmf-dist/tex/latex/ucs/data/uni-32.def
+[3] (d:/texlive/2022/texmf-dist/tex/latex/ucs/data/uni-32.def
 File: uni-32.def 2013/05/13 UCS: Unicode data U+2000..U+20FF
-) [3]
+)
 
 Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              You've used the KOMA-Script implementation of \@ssect
 (scrartcl)              from within a non compatible caller, that does not
 (scrartcl)              \scr@s@ct@@nn@m@ locally.
 (scrartcl)              This could result in several error messages on input li
-ne 335.
+ne 337.
 
 [4]
 
@@ -737,7 +737,7 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              from within a non compatible caller, that does not
 (scrartcl)              \scr@s@ct@@nn@m@ locally.
 (scrartcl)              This could result in several error messages on input li
-ne 420.
+ne 422.
 
 
 Class scrartcl Warning: Incompatible usage of \@ssect detected.
@@ -745,7 +745,7 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              from within a non compatible caller, that does not
 (scrartcl)              \scr@s@ct@@nn@m@ locally.
 (scrartcl)              This could result in several error messages on input li
-ne 437.
+ne 439.
 
 
 Class scrartcl Warning: Incompatible usage of \@ssect detected.
@@ -753,7 +753,7 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              from within a non compatible caller, that does not
 (scrartcl)              \scr@s@ct@@nn@m@ locally.
 (scrartcl)              This could result in several error messages on input li
-ne 444.
+ne 446.
 
 [5]
 
@@ -762,7 +762,7 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              from within a non compatible caller, that does not
 (scrartcl)              \scr@s@ct@@nn@m@ locally.
 (scrartcl)              This could result in several error messages on input li
-ne 473.
+ne 475.
 
 
 Class scrartcl Warning: Incompatible usage of \@ssect detected.
@@ -770,28 +770,29 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              from within a non compatible caller, that does not
 (scrartcl)              \scr@s@ct@@nn@m@ locally.
 (scrartcl)              This could result in several error messages on input li
-ne 511.
+ne 513.
 
+[6]
 
 Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              You've used the KOMA-Script implementation of \@ssect
 (scrartcl)              from within a non compatible caller, that does not
 (scrartcl)              \scr@s@ct@@nn@m@ locally.
 (scrartcl)              This could result in several error messages on input li
-ne 528.
+ne 530.
 
-[6] [7] [8] (./Xu_cv.aux)
+[7] [8] (./Xu_cv.aux)
 Package rerunfilecheck Info: File `Xu_cv.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 16764 strings out of 478268
- 291131 string characters out of 5850344
+ 16768 strings out of 478268
+ 291167 string characters out of 5850344
  777879 words of memory out of 5000000
  34625 multiletter control sequences out of 15000+600000
- 482791 words of font info for 105 fonts, out of 8000000 for 9000
+ 482959 words of font info for 107 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,13n,106p,10607b,437s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 108i,13n,106p,10607b,439s stack positions out of 10000i,1000n,20000p,200000b,200000s
 {d:/texlive/2022/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}{d:/tex
 live/2022/texmf-dist/fonts/enc/dvips/base/8r.enc}<d:/texlive/2022/texmf-dist/fo
 nts/type1/public/amsfonts/cm/cmbx10.pfb><d:/texlive/2022/texmf-dist/fonts/type1
@@ -803,7 +804,7 @@ xlive/2022/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb><d:/texlive/202
 2/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb><d:/texlive/2022/texmf-d
 ist/fonts/type1/public/cm-super/sfrm1095.pfb><d:/texlive/2022/texmf-dist/fonts/
 type1/urw/helvetic/uhvb8a.pfb>
-Output written on Xu_cv.pdf (8 pages, 156875 bytes).
+Output written on Xu_cv.pdf (8 pages, 157732 bytes).
 PDF statistics:
  134 PDF objects out of 1000 (max. 8388607)
  102 compressed objects within 2 object streams
