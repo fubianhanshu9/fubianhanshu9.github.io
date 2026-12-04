@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.8.4)  30 NOV 2026 08:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.8.4)  4 DEC 2026 17:20
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1206,15 +1206,7 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              from within a non compatible caller, that does not
 (scrartcl)              \scr@s@ct@@nn@m@ locally.
 (scrartcl)              This could result in several error messages on input li
-ne 422.
-
-
-Class scrartcl Warning: Incompatible usage of \@ssect detected.
-(scrartcl)              You've used the KOMA-Script implementation of \@ssect
-(scrartcl)              from within a non compatible caller, that does not
-(scrartcl)              \scr@s@ct@@nn@m@ locally.
-(scrartcl)              This could result in several error messages on input li
-ne 439.
+ne 429.
 
 
 Class scrartcl Warning: Incompatible usage of \@ssect detected.
@@ -1225,6 +1217,14 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 ne 446.
 
 
+Class scrartcl Warning: Incompatible usage of \@ssect detected.
+(scrartcl)              You've used the KOMA-Script implementation of \@ssect
+(scrartcl)              from within a non compatible caller, that does not
+(scrartcl)              \scr@s@ct@@nn@m@ locally.
+(scrartcl)              This could result in several error messages on input li
+ne 453.
+
+
 
 [5]
 
@@ -1233,7 +1233,7 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              from within a non compatible caller, that does not
 (scrartcl)              \scr@s@ct@@nn@m@ locally.
 (scrartcl)              This could result in several error messages on input li
-ne 475.
+ne 482.
 
 
 Class scrartcl Warning: Incompatible usage of \@ssect detected.
@@ -1241,7 +1241,7 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              from within a non compatible caller, that does not
 (scrartcl)              \scr@s@ct@@nn@m@ locally.
 (scrartcl)              This could result in several error messages on input li
-ne 513.
+ne 520.
 
 
 
@@ -1252,7 +1252,7 @@ Class scrartcl Warning: Incompatible usage of \@ssect detected.
 (scrartcl)              from within a non compatible caller, that does not
 (scrartcl)              \scr@s@ct@@nn@m@ locally.
 (scrartcl)              This could result in several error messages on input li
-ne 530.
+ne 537.
 
 
 
@@ -1268,7 +1268,7 @@ Package rerunfilecheck Info: File `Xu_cv.out' has not changed.
  ) 
 Here is how much of TeX's memory you used:
  16947 strings out of 473190
- 295859 string characters out of 5719980
+ 295861 string characters out of 5719980
  905506 words of memory out of 5000000
  39859 multiletter control sequences out of 15000+600000
  572429 words of font info for 114 fonts, out of 8000000 for 9000
@@ -1283,7 +1283,7 @@ lic/amsfonts/cm/cmsy8.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfon
 ts/cm/cmti10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmt
 t10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb><c
 :/texlive/2025/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb>
-Output written on Xu_cv.pdf (8 pages, 157580 bytes).
+Output written on Xu_cv.pdf (8 pages, 157714 bytes).
 PDF statistics:
  134 PDF objects out of 1000 (max. 8388607)
  102 compressed objects within 2 object streams
